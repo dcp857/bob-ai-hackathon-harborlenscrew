@@ -83,7 +83,7 @@ HarborLens uses deterministic, explainable risk calculation to rank vessels by s
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/dhruv857/bob-ai-hackathon-harborlenscrew.git
+git clone https://github.com/dcp857/bob-ai-hackathon-harborlenscrew.git
 cd bob-ai-hackathon-harborlenscrew
 
 # 2. Run the dependency-free local server
